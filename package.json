@@ -1,10 +1,10 @@
 {
-  "name": "ashleywillis",
-  "version": "1.2.0",
-  "description": "Ashley Willis' terminal business card",
+  "name": "omniwerx",
+  "version": "1.0.0",
+  "description": "OMNIWERX terminal business card",
   "main": "bin.js",
   "bin": {
-    "ashleywillis": "./bin.js"
+    "omniwerx": "./bin.js"
   },
   "scripts": {
     "start": "node bin.js"
@@ -12,9 +12,11 @@
   "keywords": [
     "cli",
     "business-card",
-    "npx"
+    "npx",
+    "omniwerx",
+    "consulting"
   ],
-  "author": "Ashley Willis <hello@ashley.dev> (https://ashley.dev)",
+  "author": "OMNIWERX <info@omniwerx.io> (https://omniwerx.io)",
   "license": "MIT",
   "dependencies": {
     "chalk": "^4.1.2"
